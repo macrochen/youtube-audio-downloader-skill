@@ -1,0 +1,12 @@
+
+# Added by github-skill-publisher
+.venv/
+*.egg-info/
+build/
+.DS_Store
+*.pyc
+__pycache__/
+node_modules/
+.env
+venv/
+dist/
